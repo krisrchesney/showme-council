@@ -1,0 +1,736 @@
+{
+  "meta": {
+    "doc_id": "kc-19638-minutes",
+    "source": "kansascity",
+    "body": "Council",
+    "date": "2026-12-03",
+    "kind": "minutes",
+    "pdf_url": "https://kansascity.legistar1.com/kansascity/meetings/2026/12/19638_M_Council_26-12-03_Meeting_Minutes.pdf",
+    "detail_url": "https://kansascity.legistar.com/MeetingDetail.aspx?LEGID=19638&GID=821&G=D2E89A09-8736-4EFB-B4AE-572E0903BD5A",
+    "extra": {
+      "event_id": 19638
+    }
+  },
+  "headline": "Council minutes, 2026-12-03",
+  "generated_at": "2026-12-04T16:17:57+00:00",
+  "sentences": [
+    {
+      "text": "On December 3, 2026, the council passed Ordinance 260979, which accepts a HOPWA award of $2,321,911.00 from HUD.",
+      "claim_ids": [
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "text": "The council passed Ordinance 260988, the Council Chambers Reservation Program, as substituted, and Ordinance 260983 on community improvement district policy.",
+      "claim_ids": [
+        "c10",
+        "c13"
+      ]
+    },
+    {
+      "text": "It adopted Resolution 261026, which authorizes a petition to establish the 18th and Vine Community Improvement District, and Resolution 260986, which updates the Truman Plaza Area Plan.",
+      "claim_ids": [
+        "c40",
+        "c7"
+      ]
+    },
+    {
+      "text": "Many items were referred to committees, due back 12/8/2026, including Item 261015, a $5,193,244.50 construction contract with Realm Construction, Inc., and Item 261024, which appropriates $50,805,000.00 for Fund No. 3937.",
+      "claim_ids": [
+        "c44",
+        "c45",
+        "c22",
+        "c23",
+        "c14"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "type": "vote",
+      "statement": "Resolution 260964 honoring the 2026 LaunchKC cohort was adopted.",
+      "quote": "A motion was made that this Special Action be Adopted.. The motion carried by \nthe following vote:",
+      "page": 2,
+      "matter_file": "260964",
+      "outcome": "adopted",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c2",
+      "type": "vote",
+      "statement": "Resolution 261003 recognizing Bruce Rashaw Day was adopted.",
+      "quote": "A motion was made that this Special Action be Adopted.. The motion carried by \nthe following vote:",
+      "page": 3,
+      "matter_file": "261003",
+      "outcome": "adopted",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c3",
+      "type": "vote",
+      "statement": "Resolution 261004 honoring Judge Todd D. Wilcher on his retirement was adopted.",
+      "quote": "A motion was made that this Special Action be Adopted.. The motion carried by \nthe following vote:",
+      "page": 3,
+      "matter_file": "261004",
+      "outcome": "adopted",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c6",
+      "type": "spending",
+      "statement": "Item 260941 authorizes taxable industrial revenue bonds not to exceed $572,500,000.00.",
+      "quote": "authorizing the issuance of taxable \nindustrial revenue bonds in an amount not to exceed $ 572,500,000.00",
+      "page": 4,
+      "matter_file": "260941",
+      "outcome": null,
+      "amount_usd": 572500000,
+      "code_checks": {
+        "api": "unchecked",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c7",
+      "type": "vote",
+      "statement": "Resolution 260986 updating the Truman Plaza Area Plan was adopted.",
+      "quote": "A motion was made that this Resolution be Adopted.. The motion carried by the \nfollowing vote:",
+      "page": 5,
+      "matter_file": "260986",
+      "outcome": "adopted",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c8",
+      "type": "vote",
+      "statement": "Ordinance 260985, the Wellner Architects contract amendment for Barney Allis Plaza, was passed.",
+      "quote": "A motion was made that this Ordinance be Passed.. The motion carried by the \nfollowing vote:",
+      "page": 6,
+      "matter_file": "260985",
+      "outcome": "passed",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c10",
+      "type": "vote",
+      "statement": "Ordinance 260988, the Council Chambers Reservation Program, was passed as substituted.",
+      "quote": "A motion was made that this Ordinance be Passed as Substituted.. The motion \ncarried by the following vote:",
+      "page": 6,
+      "matter_file": "260988",
+      "outcome": "passed",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c11",
+      "type": "vote",
+      "statement": "Ordinance 260979 accepting the HOPWA award was passed.",
+      "quote": "A motion was made that this Ordinance be Passed.. The motion carried by the \nfollowing vote:",
+      "page": 7,
+      "matter_file": "260979",
+      "outcome": "passed",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c12",
+      "type": "spending",
+      "statement": "Ordinance 260979 accepts a HOPWA award of $2,321,911.00 from HUD.",
+      "quote": "award from the Department of Housing & Urban Development ( HUD) in the amount of \n$2,321,911.00",
+      "page": 7,
+      "matter_file": "260979",
+      "outcome": null,
+      "amount_usd": 2321911,
+      "code_checks": {
+        "api": "unchecked",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c13",
+      "type": "vote",
+      "statement": "Ordinance 260983 on community improvement district policy was passed.",
+      "quote": "A motion was made that this Ordinance be Passed.. The motion carried by the \nfollowing vote:",
+      "page": 7,
+      "matter_file": "260983",
+      "outcome": "passed",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c14",
+      "type": "vote",
+      "statement": "Item 260998, extending the Tax Increment Financing Commission agreement, was referred to the Finance, Governance and Public Safety Committee, due back 12/8/2026.",
+      "quote": "referredto the Finance, Governance and Public Safety Committee due back on \n12/8/2026",
+      "page": 8,
+      "matter_file": "260998",
+      "outcome": "referred",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c16",
+      "type": "spending",
+      "statement": "Item 261000 estimates revenue of $127,700,000.00 in Fund No. 8198.",
+      "quote": "estimating revenue in the amount of \n$127,700,000.00 in Fund No. 8198",
+      "page": 8,
+      "matter_file": "261000",
+      "outcome": null,
+      "amount_usd": 127700000,
+      "code_checks": {
+        "api": "unchecked",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c17",
+      "type": "vote",
+      "statement": "Item 261001, the Water Revenue Bond project fund, was referred to the Finance, Governance and Public Safety Committee.",
+      "quote": "referredto the Finance, Governance and Public Safety Committee due back on \n12/8/2026",
+      "page": 9,
+      "matter_file": "261001",
+      "outcome": "referred",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c18",
+      "type": "spending",
+      "statement": "Item 261001 estimates revenue of $80,499,000.00 in Fund No. 8083.",
+      "quote": "estimating revenue in the amount of $ 80,499,000.00 in \nFund No. 8083",
+      "page": 9,
+      "matter_file": "261001",
+      "outcome": null,
+      "amount_usd": 80499000,
+      "code_checks": {
+        "api": "unchecked",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c19",
+      "type": "vote",
+      "statement": "Item 261002, a regional resource sharing agreement for the Fire Chief, was referred to the Finance, Governance and Public Safety Committee.",
+      "quote": "referredto the Finance, Governance and Public Safety Committee due back on \n12/8/2026",
+      "page": 9,
+      "matter_file": "261002",
+      "outcome": "referred",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c20",
+      "type": "vote",
+      "statement": "Item 261018, the Second Amendment to the Historic Northeast TIF Plan, was referred to the Finance, Governance and Public Safety Committee.",
+      "quote": "referredto the Finance, Governance and Public Safety Committee due back on \n12/8/2026",
+      "page": 9,
+      "matter_file": "261018",
+      "outcome": "referred",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c21",
+      "type": "vote",
+      "statement": "Item 261023 on disposing of surplus City-owned property was referred to the Finance, Governance and Public Safety Committee.",
+      "quote": "referredto the Finance, Governance and Public Safety Committee due back on \n12/8/2026",
+      "page": 10,
+      "matter_file": "261023",
+      "outcome": "referred",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c22",
+      "type": "vote",
+      "statement": "Item 261024, the General Obligation Bond fund and Schneider Electric amendment, was referred to the Finance, Governance and Public Safety Committee.",
+      "quote": "referredto the Finance, Governance and Public Safety Committee due back on \n12/8/2026",
+      "page": 10,
+      "matter_file": "261024",
+      "outcome": "referred",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c23",
+      "type": "spending",
+      "statement": "Item 261024 estimates and appropriates $50,805,000.00 for Fund No. 3937.",
+      "quote": "estimating and appropriating \n$50,805,000.00 from, the Unappropriated Fund Balance of Fund No. 3937",
+      "page": 10,
+      "matter_file": "261024",
+      "outcome": null,
+      "amount_usd": 50805000,
+      "code_checks": {
+        "api": "unchecked",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c24",
+      "type": "vote",
+      "statement": "Resolution 261027 on a public art and murals budget request was referred to the Finance, Governance and Public Safety Committee.",
+      "quote": "referredto the Finance, Governance and Public Safety Committee due back on \n12/8/2026",
+      "page": 10,
+      "matter_file": "261027",
+      "outcome": "referred",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c25",
+      "type": "spending",
+      "statement": "Resolution 261027 directs the City Manager to include a $100,000 budget request for public art and murals.",
+      "quote": "include a budget request of $100,000 from \nthe Development Services Fund",
+      "page": 10,
+      "matter_file": "261027",
+      "outcome": null,
+      "amount_usd": 100000,
+      "code_checks": {
+        "api": "unchecked",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c26",
+      "type": "vote",
+      "statement": "Item 261028 on removing bus stops at 11th Street and Grand Boulevard was referred to the Finance, Governance and Public Safety Committee.",
+      "quote": "referredto the Finance, Governance and Public Safety Committee due back on \n12/8/2026",
+      "page": 11,
+      "matter_file": "261028",
+      "outcome": "referred",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c28",
+      "type": "spending",
+      "statement": "Item 260997 accepts a $50,000.00 grant award amendment from the University of Kansas.",
+      "quote": "Accepting and approving a $ 50,000.00 grant award amendment from the University of \nKansas",
+      "page": 11,
+      "matter_file": "260997",
+      "outcome": null,
+      "amount_usd": 50000,
+      "code_checks": {
+        "api": "unchecked",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c29",
+      "type": "vote",
+      "statement": "Item 261006, the Skyview Crossing Residential 2nd Plat, was referred to the Neighborhood Planning and Development Committee.",
+      "quote": "referredto the Neighborhood Planning and Development Committee due back on \n12/8/2026",
+      "page": 12,
+      "matter_file": "261006",
+      "outcome": "referred",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c31",
+      "type": "spending",
+      "statement": "Item 261008 accepts a $30,000.00 grant award amendment from the Missouri Department of Health and Senior Services.",
+      "quote": "Accepting and approving a $ 30,000.00 grant award amendment with Missouri Department \nof Health and Senior Services",
+      "page": 12,
+      "matter_file": "261008",
+      "outcome": null,
+      "amount_usd": 30000,
+      "code_checks": {
+        "api": "unchecked",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c35",
+      "type": "spending",
+      "statement": "Item 261012 appropriates $493,000.00 from the Homesteading Authority Fund balance.",
+      "quote": "Appropriating $493,000.00 from the Unappropriated Fund Balance of the",
+      "page": 14,
+      "matter_file": "261012",
+      "outcome": null,
+      "amount_usd": 493000,
+      "code_checks": {
+        "api": "unchecked",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c36",
+      "type": "vote",
+      "statement": "Resolution 261014, a letter of endorsement for Research Medical Center, was referred to the Neighborhood Planning and Development Committee.",
+      "quote": "referredto the Neighborhood Planning and Development Committee due back on \n12/8/2026",
+      "page": 14,
+      "matter_file": "261014",
+      "outcome": "referred",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c38",
+      "type": "date",
+      "statement": "Item 261016 provides for a delayed effective date of May 1, 2027.",
+      "quote": "providing for \na delayed effective date of May 1, 2027.",
+      "page": 15,
+      "matter_file": "261016",
+      "outcome": null,
+      "amount_usd": null,
+      "code_checks": {
+        "api": "unchecked",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c39",
+      "type": "vote",
+      "statement": "Item 261017, the Brookside Shops signage plan, was referred to the Neighborhood Planning and Development Committee.",
+      "quote": "referredto the Neighborhood Planning and Development Committee due back on \n12/8/2026",
+      "page": 15,
+      "matter_file": "261017",
+      "outcome": "referred",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c40",
+      "type": "vote",
+      "statement": "Resolution 261026, authorizing a petition to establish the 18th and Vine Community Improvement District, was adopted.",
+      "quote": "A motion was made that this Resolution be Adopted.. The motion carried by the \nfollowing vote:",
+      "page": 16,
+      "matter_file": "261026",
+      "outcome": "adopted",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c41",
+      "type": "vote",
+      "statement": "Item 261029 on Community Improvement District reporting requirements was referred to the Neighborhood Planning and Development Committee.",
+      "quote": "referredto the Neighborhood Planning and Development Committee due back on \n12/8/2026",
+      "page": 16,
+      "matter_file": "261029",
+      "outcome": "referred",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c43",
+      "type": "spending",
+      "statement": "Item 261013 authorizes a $613,400.00 contract amendment with Jacobs Engineering Group, Inc.",
+      "quote": "Authorizing a $ 613,400.00 design professional services contract Amendment No. 2 to \nContract No. 1678 with Jacobs Engineering Group, Inc .",
+      "page": 16,
+      "matter_file": "261013",
+      "outcome": null,
+      "amount_usd": 613400,
+      "code_checks": {
+        "api": "unchecked",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c44",
+      "type": "vote",
+      "statement": "Item 261015, a construction contract with Realm Construction, was referred to the Transportation, Infrastructure and Operations Committee.",
+      "quote": "referredto the Transportation, Infrastructure and Operations Committee due back \non 12/8/2026",
+      "page": 17,
+      "matter_file": "261015",
+      "outcome": "referred",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c45",
+      "type": "spending",
+      "statement": "Item 261015 authorizes a $5,193,244.50 construction contract with Realm Construction, Inc.",
+      "quote": "enter into a $ 5,193,244.50 \nconstruction contract with Realm Construction, Inc .",
+      "page": 17,
+      "matter_file": "261015",
+      "outcome": null,
+      "amount_usd": 5193244.5,
+      "code_checks": {
+        "api": "unchecked",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c46",
+      "type": "vote",
+      "statement": "Item 261019, airport farm land leases, was referred to the Transportation, Infrastructure and Operations Committee.",
+      "quote": "referredto the Transportation, Infrastructure and Operations Committee due back \non 12/8/2026",
+      "page": 17,
+      "matter_file": "261019",
+      "outcome": "referred",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c47",
+      "type": "spending",
+      "statement": "Item 261019 estimates revenue of $832,899.00 from airport farm land leases.",
+      "quote": "estimating revenue in the amount of $832,899.00",
+      "page": 17,
+      "matter_file": "261019",
+      "outcome": null,
+      "amount_usd": 832899,
+      "code_checks": {
+        "api": "unchecked",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c50",
+      "type": "vote",
+      "statement": "Item 261021 on permit fee adjustments was referred to the Transportation, Infrastructure and Operations Committee.",
+      "quote": "referredto the Transportation, Infrastructure and Operations Committee due back \non 12/8/2026",
+      "page": 18,
+      "matter_file": "261021",
+      "outcome": "referred",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c51",
+      "type": "vote",
+      "statement": "Item 261022, agreements with the Missouri Department of Transportation, was referred to the Transportation, Infrastructure and Operations Committee.",
+      "quote": "referredto the Transportation, Infrastructure and Operations Committee due back \non 12/8/2026",
+      "page": 18,
+      "matter_file": "261022",
+      "outcome": "referred",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c52",
+      "type": "vote",
+      "statement": "Item 261025, the McClure Engineering contract renewal, was referred to the Transportation, Infrastructure and Operations Committee.",
+      "quote": "referredto the Transportation, Infrastructure and Operations Committee due back \non 12/8/2026",
+      "page": 19,
+      "matter_file": "261025",
+      "outcome": "referred",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "agree",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c53",
+      "type": "vote",
+      "statement": "Notice of Intent 260999 on industrial revenue bonds for SMWC Acquisition Co., Inc. was received and filed.",
+      "quote": "received and filed\nNotice of Intent to Accept the Industrial Development Contract proposal",
+      "page": 19,
+      "matter_file": "260999",
+      "outcome": "other",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "unchecked",
+        "quote_match": "exact"
+      }
+    },
+    {
+      "id": "c54",
+      "type": "vote",
+      "statement": "Notice of Intent 261007 for the 115 W 39th Street Project was received and filed.",
+      "quote": "Attachments: Notice of Intent - 115 W 39th Street Project 11.23.2026\nreceived and filed",
+      "page": 19,
+      "matter_file": "261007",
+      "outcome": "other",
+      "amount_usd": null,
+      "code_checks": {
+        "api": "unchecked",
+        "quote_match": "exact"
+      }
+    }
+  ],
+  "members_checked": true,
+  "report": {
+    "doc_id": "kc-19638-minutes",
+    "claims_extracted": 55,
+    "claims_accepted": 41,
+    "claims_rejected": 14,
+    "claim_pass_rate": 0.745,
+    "reject_reasons": {
+      "number_not_in_quote": 13,
+      "quote_too_short": 1
+    },
+    "code_vs_checker": {
+      "compared": 55,
+      "agree": 41
+    },
+    "sentences_written": 8,
+    "sentences_published": 4,
+    "sentence_pass_rate": 0.5,
+    "headline_checked": false,
+    "coverage": {
+      "voted": 9,
+      "covered": 9,
+      "rate": 1.0,
+      "missing": []
+    },
+    "at": "2026-12-04T16:17:57+00:00",
+    "stub": false,
+    "auth": "subscription",
+    "usage": {
+      "tokens_in": 63732,
+      "tokens_out": 11321,
+      "turns": 6,
+      "seconds": 59.9,
+      "tokens": {
+        "input": 6,
+        "cacheRead": 0,
+        "cacheWrite": 63726,
+        "output": 11321
+      },
+      "api_equiv_usd": 0.3681,
+      "by_stage": {
+        "extractor": {
+          "tokens_in": 20932,
+          "tokens_out": 7512,
+          "tokens": {
+            "input": 2,
+            "cacheRead": 0,
+            "cacheWrite": 20930,
+            "output": 7512
+          },
+          "turns": 2,
+          "seconds": 37.1,
+          "api_equiv_usd": 0.15884399999999999,
+          "models": [
+            "claude-sonnet-5-5"
+          ]
+        },
+        "summarizer": {
+          "tokens_in": 10493,
+          "tokens_out": 758,
+          "tokens": {
+            "input": 2,
+            "cacheRead": 0,
+            "cacheWrite": 10491,
+            "output": 758
+          },
+          "turns": 2,
+          "seconds": 5.7,
+          "api_equiv_usd": 0.049548,
+          "models": [
+            "claude-sonnet-5-5"
+          ]
+        },
+        "fact-checker": {
+          "tokens_in": 32307,
+          "tokens_out": 3051,
+          "tokens": {
+            "input": 2,
+            "cacheRead": 0,
+            "cacheWrite": 32305,
+            "output": 3051
+          },
+          "turns": 2,
+          "seconds": 17.1,
+          "api_equiv_usd": 0.159734,
+          "models": [
+            "claude-sonnet-5-5"
+          ]
+        }
+      }
+    },
+    "models": [
+      "claude-sonnet-5-5"
+    ],
+    "canary": {
+      "total": 4,
+      "checker_caught": 4,
+      "code_caught": 2,
+      "caught_by_either": 4,
+      "by_type": {
+        "flip_outcome": {
+          "total": 2,
+          "checker_caught": 2
+        },
+        "swap_body": {
+          "total": 2,
+          "checker_caught": 2
+        }
+      }
+    }
+  }
+}
